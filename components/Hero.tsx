@@ -27,7 +27,7 @@ export default function Hero() {
       id="acasa"
       className="relative flex h-[100svh] min-h-[600px] items-center justify-center overflow-hidden"
     >
-      {/* Fundal video (lacul) */}
+      {/* Fundal video (clipul de eveniment) */}
       <div className="absolute inset-0 scale-105">
         <VideoBackground
           src={hero.video.mp4}

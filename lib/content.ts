@@ -35,10 +35,11 @@ export const hero = {
   subtitle:
     "Cea mai frumoasă locație de evenimente din Craiova — în mijlocul naturii, lângă lac, într-un cadru de poveste.",
   // Imagine folosită doar pentru Open Graph / date structurate (posterul clipului)
-  image: "/videos/lac-poster.jpg",
-  imageAlt: "Lacul și grădinile de la Laguna Verde Craiova",
+  image: "/videos/eveniment-poster.jpg",
+  imageAlt:
+    "Aranjament cu arcadă și baloane pastelate pentru eveniment la Laguna Verde Craiova",
   // Fundal video (cu poster pentru fallback / mișcare redusă)
-  video: { mp4: "/videos/lac.mp4", poster: "/videos/lac-poster.jpg" },
+  video: { mp4: "/videos/eveniment.mp4", poster: "/videos/eveniment-poster.jpg" },
   primaryCta: { label: "Cere ofertă", href: "#contact" },
   secondaryCta: { label: "Vezi pe viu", href: "#pe-viu" },
 };
@@ -85,9 +86,9 @@ export const showcase = {
   title: "Vezi atmosfera în mișcare",
   text: "Câteva momente filmate chiar la Laguna Verde — de la liniștea de lângă lac până la decorurile pregătite pentru evenimentele voastre.",
   video: {
-    mp4: "/videos/eveniment.mp4",
-    poster: "/videos/eveniment-poster.jpg",
-    alt: "Aranjament cu arcadă și baloane pastelate pentru eveniment la Laguna Verde Craiova",
+    mp4: "/videos/lac.mp4",
+    poster: "/videos/lac-poster.jpg",
+    alt: "Lacul și grădinile de la Laguna Verde Craiova",
   },
   cta: { label: "Cere ofertă", href: "#contact" },
 };
